@@ -2,7 +2,7 @@
 
   <ItemGroup>
     <!-- Roslyn: keep at or below the compiler in the pinned SDK, or consumers cannot load the generator. -->
-    <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.12.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.13.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.13.0" />
 
     <!-- Testing -->
